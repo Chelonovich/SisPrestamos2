@@ -1,0 +1,222 @@
+/*
+ * AdminLTE - Tema Claro con Sidebar Oscuro
+ * Personalización para un diseño moderno y minimalista.
+ */
+
+/* ========================================================= */
+/* === 1. VARIABLES Y CONFIGURACIÓN GENERAL === */
+/* ========================================================= */
+
+:root {
+    /* Colores del tema */
+    --color-page-bg: #f8f9fa; /* Fondo claro de la página */
+    --color-sidebar-bg: #343a40; /* Fondo oscuro del sidebar */
+    --color-sidebar-link: #c0c4c8; /* Enlaces en el sidebar */
+    --color-sidebar-link-hover: #ffffff; /* Enlaces al pasar el mouse */
+    --color-sidebar-link-active: #ffffff; /* Enlace activo */
+    --color-sidebar-active-bg: #007bff; /* Fondo del enlace activo (azul) */
+    --color-text-dark: #343a40; /* Texto principal oscuro */
+    --color-border: #e9ecef; /* Borde suave */
+
+    /* Fuentes y tipografía */
+    --font-family-primary: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    --font-weight-bold: 600;
+}
+
+/* Restablecimiento y estilos base del cuerpo */
+body {
+    font-family: var(--font-family-primary) !important;
+}
+
+body.sidebar-mini {
+    background: var(--color-page-bg) !important;
+}
+
+/* ========================================================= */
+/* === 2. SIDEBAR Y BARRA DE NAVEGACIÓN === */
+/* ========================================================= */
+
+.main-sidebar,
+.main-sidebar::before,
+.main-sidebar .sidebar {
+    background: var(--color-sidebar-bg) !important;
+}
+
+.main-sidebar {
+    border-right: none !important;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Logo de la marca */
+.main-sidebar .brand-link {
+    background: var(--color-sidebar-bg) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+    color: var(--color-sidebar-link-hover) !important;
+    font-weight: var(--font-weight-bold) !important;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+    transition: background-color 0.3s ease;
+}
+
+.main-sidebar .brand-link:hover {
+    background: #495057 !important;
+}
+
+.brand-image {
+    opacity: 0.8;
+}
+
+/* Navegación del sidebar */
+.nav-sidebar .nav-item {
+    margin-bottom: 3px;
+}
+
+.nav-sidebar .nav-link {
+    color: var(--color-sidebar-link) !important;
+    transition: all 0.3s ease !important;
+    border-radius: 5px;
+    padding: 12px 15px;
+}
+
+.nav-sidebar .nav-link:hover {
+    color: var(--color-sidebar-link-hover) !important;
+    background-color: #495057 !important;
+}
+
+.nav-sidebar .nav-link.active {
+    background: var(--color-sidebar-active-bg) !important;
+    color: var(--color-sidebar-link-active) !important;
+    font-weight: var(--font-weight-bold) !important;
+    box-shadow: 0 2px 8px rgba(0, 123, 255, 0.3);
+}
+
+.nav-sidebar .nav-link i {
+    color: var(--color-sidebar-link) !important;
+    transition: color 0.3s ease;
+}
+
+.nav-sidebar .nav-link:hover i,
+.nav-sidebar .nav-link.active i {
+    color: var(--color-sidebar-link-active) !important;
+}
+
+/* Submenús */
+.nav-sidebar .nav-treeview {
+    background: rgba(0, 0, 0, 0.2) !important;
+    margin-left: 10px;
+    padding: 8px 0;
+    border-radius: 5px;
+}
+
+.nav-sidebar .nav-treeview .nav-link {
+    padding: 8px 15px 8px 30px !important;
+}
+
+/* ========================================================= */
+/* === 3. CONTENIDO PRINCIPAL === */
+/* ========================================================= */
+
+.content-wrapper {
+    background: var(--color-page-bg) !important;
+    color: var(--color-text-dark) !important;
+    padding: 20px !important;
+}
+
+.content-header {
+    background: transparent !important;
+    padding: 0 0 15px 0 !important;
+}
+
+.content-header h1 {
+    color: var(--color-text-dark) !important;
+    font-weight: var(--font-weight-bold) !important;
+    font-size: 2rem !important;
+}
+
+/* Paneles (Cards) */
+.card {
+    border-radius: 8px !important;
+    border: 1px solid var(--color-border) !important;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05) !important;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08) !important;
+}
+
+.card-header {
+    background-color: var(--color-page-bg) !important;
+    border-bottom: 1px solid var(--color-border) !important;
+    color: var(--color-text-dark) !important;
+    font-weight: var(--font-weight-bold) !important;
+    border-radius: 8px 8px 0 0 !important;
+    padding: 15px 20px !important;
+}
+
+.card-title {
+    font-size: 1.1rem !important;
+}
+
+.card-body {
+    background-color: #ffffff !important;
+    color: var(--color-text-dark) !important;
+}
+
+/* ========================================================= */
+/* === 4. COMPONENTES VARIOS (Botones, Tablas) === */
+/* ========================================================= */
+
+/* Botones */
+.btn-primary {
+    background-color: var(--color-sidebar-active-bg) !important;
+    border-color: var(--color-sidebar-active-bg) !important;
+    color: white !important;
+    font-weight: var(--font-weight-bold) !important;
+    border-radius: 5px !important;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #0069d9 !important;
+    border-color: #0062cc !important;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 5px rgba(0, 123, 255, 0.3);
+}
+
+/* Tablas */
+.table {
+    color: var(--color-text-dark) !important;
+}
+
+.table th {
+    background-color: #e9ecef !important;
+    border-color: var(--color-border) !important;
+    color: var(--color-text-dark) !important;
+    font-weight: var(--font-weight-bold) !important;
+}
+
+.table td {
+    border-color: var(--color-border) !important;
+}
+
+/* Formularios */
+.form-control {
+    border-color: var(--color-border) !important;
+}
+
+.form-control:focus {
+    border-color: var(--color-sidebar-active-bg) !important;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25) !important;
+}
+
+/* ========================================================= */
+/* === 5. FOOTER === */
+/* ========================================================= */
+
+.main-footer {
+    background-color: #ffffff !important;
+    border-top: 1px solid var(--color-border) !important;
+    color: #6c757d !important;
+    padding: 15px 20px !important;
+}

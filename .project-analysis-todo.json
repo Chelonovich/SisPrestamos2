@@ -1,0 +1,28 @@
+{
+  "todo": [
+    {
+      "id": 1,
+      "title": "Crear inventario del proyecto",
+      "description": "Leer composer.json, package.json, README.md, routes/web.php y listar controladores/migrations para obtener un panorama general.",
+      "status": "in-progress"
+    },
+    {
+      "id": 2,
+      "title": "Inspeccionar dependencias y scripts",
+      "description": "Analizar dependencias de composer y npm, scripts y posibles vulnerabilidades o incongruencias.",
+      "status": "not-started"
+    },
+    {
+      "id": 3,
+      "title": "Escanear controladores, modelos y migraciones",
+      "description": "Buscar puntos críticos: llamadas a servicios externos, jobs, notificaciones, uso de facades y seguridad.",
+      "status": "not-started"
+    },
+    {
+      "id": 4,
+      "title": "Generar informe y recomendaciones",
+      "description": "Proveer resumen, problemas detectados y pasos recomendados (priorizados).",
+      "status": "not-started"
+    }
+  ]
+}
